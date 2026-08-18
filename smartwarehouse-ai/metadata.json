@@ -1,0 +1,10 @@
+{
+  "name": "SmartWarehouse AI",
+  "description": "Smart warehouse operations and order fulfillment platform with automated priority scoring, visual product identification, image uploads, and real-time lifecycle tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
